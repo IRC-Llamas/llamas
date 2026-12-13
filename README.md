@@ -149,7 +149,8 @@ Examples of bot abuse include:
 
 ## About The Chanops
 
-You can use `/msg chanserv flags ##llamas +o` to view a list of `##llamas` channel operators.
+You can use `/msg chanserv flags ##llamas-ops +o` to view a list of `##llamas` channel operators.
+Anyone with permissions in `##llamas-ops` also has operator permissions in `##llamas`.
 `/ignore` them at your own risk!
 
 ### Contacting Ops
